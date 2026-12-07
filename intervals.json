@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:49:05.904092",
+  "generated_at": "2026-12-07T12:58:51.733650",
   "version": "3.86",
   "scan_hours": 72,
   "retention_days": 8,
@@ -111,6 +111,25 @@
           "avg_hr": 102,
           "max_hr": 106,
           "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i219336873",
+      "date": "2026-12-07",
+      "type": "VirtualRide",
+      "name": "Indoor Cycling",
+      "interval_summary": [
+        "1x 19m51s 121bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "1191s@121bpm",
+          "duration_secs": 1191,
+          "avg_hr": 121,
+          "max_hr": 130,
+          "zone": 2
         }
       ]
     }
