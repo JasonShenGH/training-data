@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:07:31.775699",
+  "generated_at": "2026-12-09T00:45:36.945604",
   "version": "3.86",
   "scan_hours": 72,
   "retention_days": 8,
@@ -42,48 +42,6 @@
           "duration_secs": 8,
           "avg_hr": 129,
           "max_hr": 130,
-          "zone": 2
-        }
-      ]
-    },
-    {
-      "activity_id": "i217646411",
-      "date": "2026-11-30",
-      "type": "Ride",
-      "name": "\u4e0a\u6d77\u5e02",
-      "interval_summary": [
-        "1x 18m23s 115bpm",
-        "1x 6m54s 124bpm"
-      ],
-      "intervals": [
-        {
-          "type": "WORK",
-          "label": "1103s@115bpm",
-          "duration_secs": 1103,
-          "avg_hr": 115,
-          "max_hr": 138,
-          "zone": 2
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 89,
-          "avg_hr": 128,
-          "max_hr": 133,
-          "zone": 2
-        },
-        {
-          "type": "WORK",
-          "label": "414s@124bpm",
-          "duration_secs": 414,
-          "avg_hr": 124,
-          "max_hr": 134,
-          "zone": 2
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 71,
-          "avg_hr": 124,
-          "max_hr": 126,
           "zone": 2
         }
       ]
