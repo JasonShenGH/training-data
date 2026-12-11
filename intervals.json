@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:58:17.890445",
+  "generated_at": "2026-12-11T09:39:19.767308",
   "version": "3.86",
   "scan_hours": 72,
   "retention_days": 8,
@@ -106,6 +106,25 @@
           "duration_secs": 1202,
           "avg_hr": 121,
           "max_hr": 129,
+          "zone": 2
+        }
+      ]
+    },
+    {
+      "activity_id": "i221134711",
+      "date": "2026-12-11",
+      "type": "VirtualRide",
+      "name": "IntervalCoach - Fat Max Endurance",
+      "interval_summary": [
+        "1x 19m59s 120bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "1199s@120bpm",
+          "duration_secs": 1199,
+          "avg_hr": 120,
+          "max_hr": 133,
           "zone": 2
         }
       ]
