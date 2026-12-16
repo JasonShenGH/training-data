@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:53:22.456366",
+  "generated_at": "2026-12-16T15:14:09.705922",
   "version": "3.86",
   "scan_hours": 72,
   "retention_days": 8,
@@ -57,6 +57,25 @@
           "duration_secs": 1197,
           "avg_hr": 123,
           "max_hr": 133,
+          "zone": 2
+        }
+      ]
+    },
+    {
+      "activity_id": "i223377638",
+      "date": "2026-12-16",
+      "type": "VirtualRide",
+      "name": "IntervalCoach - Ramp Test",
+      "interval_summary": [
+        "1x 15m37s 121bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "937s@121bpm",
+          "duration_secs": 937,
+          "avg_hr": 121,
+          "max_hr": 130,
           "zone": 2
         }
       ]
