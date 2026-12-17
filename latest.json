@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-16T22:40:11.904895",
+    "last_updated": "2026-12-17T02:51:21.196143",
     "data_range_days": 90,
     "extended_range_days": 28,
     "version": "3.86"
@@ -107,7 +107,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": -9.0
+        "value": -5.4
       }
     },
     "signal_summary": {
@@ -130,7 +130,7 @@
   "history": {
     "available": true,
     "last_generated": "2026-10-19",
-    "age_days": 58,
+    "age_days": 59,
     "total_months": 29,
     "history_confidence": "high"
   },
@@ -162,11 +162,11 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 22.32,
-      "atl": 31.34,
-      "tsb": -9.02,
-      "ramp_rate": 1.34,
-      "fitness_source": "From Intervals.icu API (reflects completed workouts)"
+      "ctl": 21.79,
+      "atl": 27.17,
+      "tsb": -5.38,
+      "ramp_rate": 1.31,
+      "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
     },
     "thresholds": {
       "eftp": 125.3,
@@ -203,7 +203,7 @@
     },
     "current_metrics": {
       "weight_kg": 60.2,
-      "resting_hr": 57,
+      "resting_hr": 63,
       "hrv": null,
       "sleep_quality": null,
       "sleep_hours": null,
@@ -241,7 +241,7 @@
     "hrv_baseline_7d": null,
     "rhr_baseline_7d": 63.4,
     "hrv_baseline_28d": null,
-    "rhr_baseline_28d": 60.7,
+    "rhr_baseline_28d": 60.9,
     "latest_hrv": null,
     "latest_rhr": null,
     "acwr": 1.03,
@@ -363,7 +363,6 @@
       "completed_days": 12,
       "matched_days": 12,
       "planned_dates": [
-        "2026-09-18",
         "2026-09-20",
         "2026-09-27",
         "2026-09-28",
@@ -413,7 +412,8 @@
         "2026-12-11",
         "2026-12-13",
         "2026-12-14",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ],
       "completed_dates": [
         "2026-11-20",
@@ -442,15 +442,15 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 0.78,
-          "hard_sessions_planned": 4,
+          "planned_tss_delta": 0.97,
+          "hard_sessions_planned": 3,
           "race_proximity": null,
           "next_week_load": 0.34,
-          "plan_coverage_current_week": 0.8,
+          "plan_coverage_current_week": 0.6,
           "plan_coverage_next_week": 0.4
         },
         "data_quality": "good",
-        "stream_agreement": false
+        "stream_agreement": null
       },
       "previous_phase": "Base",
       "phase_duration_weeks": 5,
@@ -480,7 +480,7 @@
     "p_max": 393,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-16T22:40:11.903690",
+    "calculation_timestamp": "2026-12-17T02:51:21.195524",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 89,
@@ -1813,45 +1813,6 @@
     }
   ],
   "wellness_data": [
-    {
-      "date": "2026-09-18",
-      "weight_kg": 59.1,
-      "resting_hr": 61,
-      "hrv_rmssd": null,
-      "hrv_sdnn": 41.38047,
-      "sleep_hours": 7.8,
-      "sleep_formatted": "7h47m",
-      "sleep_quality": null,
-      "sleep_score": null,
-      "mental_energy": null,
-      "avg_sleeping_hr": null,
-      "vo2max": null,
-      "fatigue": null,
-      "soreness": null,
-      "stress": null,
-      "mood": null,
-      "motivation": null,
-      "injury": null,
-      "hydration": null,
-      "spO2": 96.0,
-      "blood_glucose": null,
-      "systolic": null,
-      "diastolic": null,
-      "baevsky_si": null,
-      "lactate": null,
-      "respiration": null,
-      "body_fat_pct": null,
-      "abdomen_cm": null,
-      "steps": 5190,
-      "hydration_volume_l": null,
-      "kcal_consumed": null,
-      "carbohydrates_g": null,
-      "protein_g": null,
-      "fat_g": null,
-      "menstrual_phase": null,
-      "menstrual_phase_predicted": null,
-      "readiness": null
-    },
     {
       "date": "2026-09-19",
       "weight_kg": null,
@@ -5287,6 +5248,45 @@
     {
       "date": "2026-12-16",
       "weight_kg": null,
+      "resting_hr": 63,
+      "hrv_rmssd": null,
+      "hrv_sdnn": 43.025913,
+      "sleep_hours": 7.55,
+      "sleep_formatted": "7h32m",
+      "sleep_quality": null,
+      "sleep_score": null,
+      "mental_energy": null,
+      "avg_sleeping_hr": null,
+      "vo2max": null,
+      "fatigue": null,
+      "soreness": null,
+      "stress": null,
+      "mood": null,
+      "motivation": null,
+      "injury": null,
+      "hydration": null,
+      "spO2": 97.0,
+      "blood_glucose": null,
+      "systolic": null,
+      "diastolic": null,
+      "baevsky_si": null,
+      "lactate": null,
+      "respiration": null,
+      "body_fat_pct": null,
+      "abdomen_cm": null,
+      "steps": 9526,
+      "hydration_volume_l": 0.6728426,
+      "kcal_consumed": 2653,
+      "carbohydrates_g": 294.19473,
+      "protein_g": 151.208,
+      "fat_g": 99.34132,
+      "menstrual_phase": null,
+      "menstrual_phase_predicted": null,
+      "readiness": null
+    },
+    {
+      "date": "2026-12-17",
+      "weight_kg": null,
       "resting_hr": null,
       "hrv_rmssd": null,
       "hrv_sdnn": null,
@@ -5325,18 +5325,6 @@
     }
   ],
   "planned_workouts": [
-    {
-      "id": 167825778,
-      "date": "2026-12-16",
-      "name": "IntervalCoach - Ramp Test",
-      "type": "WORKOUT",
-      "sport_type": "Ride",
-      "planned_tss": 121,
-      "duration_hours": 0.83,
-      "duration_formatted": "50m",
-      "workout_summary": null,
-      "description": "Warmup\n- 9m ramp 59-98w 85rpm\n\nMain Set\n- Step 52% 90rpm 1m 68w 90rpm\n- Step 58% 90rpm 1m 76w 90rpm\n- Step 64% 90rpm 1m 84w 90rpm\n- Step 70% 90rpm 1m 92w 90rpm\n- Step 76% 90rpm 1m 100w 90rpm\n- Step 82% 90rpm 1m 107w 90rpm\n- Step 88% 90rpm 1m 115w 90rpm\n- Step 94% 90rpm 1m 123w 90rpm\n- Step 100% 90rpm 1m 131w 90rpm\n- Step 106% 90rpm 1m 139w 90rpm\n- Step 112% 90rpm 1m 147w 90rpm\n- Step 118% 90rpm 1m 155w 90rpm\n- Step 124% 90rpm 1m 162w 90rpm\n- Step 130% 90rpm 1m 170w 90rpm\n- Step 136% 90rpm 1m 178w 90rpm\n- Step 142% 90rpm 1m 186w 90rpm\n- Step 148% 90rpm 1m 194w 90rpm\n- Step 154% 90rpm 1m 202w 90rpm\n- Step 160% 90rpm 1m 210w 90rpm\n- Step 166% 90rpm 1m 217w 90rpm\n- Step 172% 90rpm 1m 225w 90rpm\n- Step 178% 90rpm 1m 233w 90rpm\n- Step 184% 90rpm 1m 241w 90rpm\n- Step 190% 90rpm 1m 249w 90rpm\n- Step 196% 90rpm 1m 257w 90rpm\n- Easy Spin 85rpm 10m 59-72w 85rpm\n\nCooldown\n- 6m ramp 85-59w\n\n[Weekly Plan - Build \u00b7 type:rampTest \u00b7 v:1]\n\n[Watts @ FTP 131]"
-    },
     {
       "id": 167137481,
       "date": "2026-12-17",
@@ -5399,12 +5387,12 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 4,
+    "attempted": 3,
     "success": 2,
     "patternA": 2,
     "patternB": 0,
     "bail_no_workout_doc": 2,
-    "bail_no_match": 2
+    "bail_no_match": 1
   },
   "weekly_summary": {
     "total_training_hours": 23.45,
