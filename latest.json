@@ -62,15 +62,15 @@
       "menstrual": "menstrual_phase and menstrual_phase_predicted are not on the 1-4 scale. Values: PERIOD, FOLLICULAR, OVULATION, LUTEAL, etc."
     },
     "quick_stats": {
-      "total_training_hours": 23.45,
-      "total_training_formatted": "23h27m",
-      "total_activities": 30,
-      "total_tss": 799
+      "total_training_hours": 24.92,
+      "total_training_formatted": "24h55m",
+      "total_activities": 32,
+      "total_tss": 845
     }
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-17T02:51:21.196143",
+    "last_updated": "2026-12-17T09:30:14.328041",
     "data_range_days": 90,
     "extended_range_days": 28,
     "version": "3.86"
@@ -99,7 +99,7 @@
       },
       "acwr": {
         "status": "green",
-        "value": 1.03
+        "value": 1.19
       },
       "ri": {
         "status": "unavailable",
@@ -107,7 +107,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": -5.4
+        "value": -10.4
       }
     },
     "signal_summary": {
@@ -137,8 +137,8 @@
   "summary": {
     "period_description": "Last 90 days of training (including today)",
     "note": "Duration calculated from API moving_time field.",
-    "total_duration_decimal_hours": 23.45,
-    "total_activities": 30,
+    "total_duration_decimal_hours": 24.92,
+    "total_activities": 32,
     "by_activity_type": {
       "Ride": {
         "duration_decimal_hours": 3.58,
@@ -147,26 +147,26 @@
         "distance_km": 67.3
       },
       "VirtualRide": {
-        "duration_decimal_hours": 2.51,
-        "count": 8,
-        "tss": 70,
+        "duration_decimal_hours": 2.84,
+        "count": 9,
+        "tss": 80,
         "distance_km": 0.0
       },
       "WeightTraining": {
-        "duration_decimal_hours": 17.36,
-        "count": 17,
-        "tss": 622,
+        "duration_decimal_hours": 18.5,
+        "count": 18,
+        "tss": 658,
         "distance_km": 0.0
       }
     }
   },
   "current_status": {
     "fitness": {
-      "ctl": 21.79,
-      "atl": 27.17,
-      "tsb": -5.38,
-      "ramp_rate": 1.31,
-      "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
+      "ctl": 22.88,
+      "atl": 33.29,
+      "tsb": -10.41,
+      "ramp_rate": 2.39,
+      "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
       "eftp": 125.3,
@@ -244,77 +244,77 @@
     "rhr_baseline_28d": 60.9,
     "latest_hrv": null,
     "latest_rhr": null,
-    "acwr": 1.03,
+    "acwr": 1.19,
     "acwr_interpretation": "optimal",
-    "monotony": 1.05,
-    "monotony_interpretation": "normal (primary sport 1.02, total 1.05 inflated by multi-sport)",
+    "monotony": 1.43,
+    "monotony_interpretation": "normal (primary sport 1.36, total 1.43 inflated by multi-sport)",
     "primary_sport": "strength",
-    "primary_sport_monotony": 1.02,
-    "primary_sport_tss_7d": 179.0,
-    "effective_monotony": 1.02,
+    "primary_sport_monotony": 1.36,
+    "primary_sport_tss_7d": 215.0,
+    "effective_monotony": 1.36,
     "multi_sport_detected": true,
-    "strain": 215.0,
-    "stress_tolerance": 2.0,
+    "strain": 359.0,
+    "stress_tolerance": 2.5,
     "load_recovery_ratio": null,
-    "tss_7d_total": 205.0,
-    "tss_28d_total": 799.0,
+    "tss_7d_total": 251.0,
+    "tss_28d_total": 845.0,
     "zone_distribution_7d": {
-      "z1_hours": 5.62,
-      "z2_hours": 11.29,
-      "z3_hours": 4.41,
+      "z1_hours": 5.9,
+      "z2_hours": 12.29,
+      "z3_hours": 4.58,
       "z4_plus_hours": 0.99,
-      "total_hours": 22.3,
+      "total_hours": 23.77,
       "zone_basis": "mixed"
     },
-    "grey_zone_percentage": 19.8,
+    "grey_zone_percentage": 19.3,
     "grey_zone_note": "Gray Zone % (Z3/tempo) - minimize in polarized training",
-    "quality_intensity_percentage": 4.4,
+    "quality_intensity_percentage": 4.2,
     "quality_intensity_note": "Quality Intensity % (Z4+/threshold+) - target ~20% in polarized training",
-    "polarisation_index": 0.76,
+    "polarisation_index": 0.77,
     "polarisation_note": "Easy time (Z1+Z2) / Total - target ~80% in polarized training",
     "hard_days_this_week": 0,
     "hard_days_note": "Power ladder: z3+ >= 30min, z4+ >= 10min, z5+ >= 5min, z6+ >= 2min, z7 >= 1min. HR fallback (when no power): z4+ >= 10min, z5+ >= 5min. Per Seiler 3-zone model + Foster. HR-based days flagged with intensity_basis: hr",
     "seiler_tid_7d": {
-      "z1_seconds": 60859,
-      "z2_seconds": 15862,
-      "z3_seconds": 3563,
-      "z1_pct": 75.8,
-      "z2_pct": 19.8,
-      "z3_pct": 4.4,
+      "z1_seconds": 65492,
+      "z2_seconds": 16502,
+      "z3_seconds": 3567,
+      "z1_pct": 76.5,
+      "z2_pct": 19.3,
+      "z3_pct": 4.2,
       "polarization_index": null,
       "classification": "Pyramidal",
       "zone_basis": "mixed"
     },
     "seiler_tid_7d_primary": {
-      "z1_seconds": 41360,
-      "z2_seconds": 14016,
-      "z3_seconds": 3165,
-      "z1_pct": 70.7,
-      "z2_pct": 23.9,
-      "z3_pct": 5.4,
+      "z1_seconds": 44844,
+      "z2_seconds": 14613,
+      "z3_seconds": 3169,
+      "z1_pct": 71.6,
+      "z2_pct": 23.3,
+      "z3_pct": 5.1,
       "polarization_index": null,
       "classification": "Pyramidal",
       "zone_basis": "hr",
       "sport": "strength"
     },
     "seiler_tid_28d": {
-      "z1_seconds": 60859,
-      "z2_seconds": 15862,
-      "z3_seconds": 3563,
-      "z1_pct": 75.8,
-      "z2_pct": 19.8,
-      "z3_pct": 4.4,
+      "z1_seconds": 65492,
+      "z2_seconds": 16502,
+      "z3_seconds": 3567,
+      "z1_pct": 76.5,
+      "z2_pct": 19.3,
+      "z3_pct": 4.2,
       "polarization_index": null,
       "classification": "Pyramidal",
       "zone_basis": "mixed"
     },
     "seiler_tid_28d_primary": {
-      "z1_seconds": 41360,
-      "z2_seconds": 14016,
-      "z3_seconds": 3165,
-      "z1_pct": 70.7,
-      "z2_pct": 23.9,
-      "z3_pct": 5.4,
+      "z1_seconds": 44844,
+      "z2_seconds": 14613,
+      "z3_seconds": 3169,
+      "z1_pct": 71.6,
+      "z2_pct": 23.3,
+      "z3_pct": 5.1,
       "polarization_index": null,
       "classification": "Pyramidal",
       "zone_basis": "hr",
@@ -357,11 +357,11 @@
         "note": "Compares 7d vs 28d Seiler TID to detect distribution shifts. pi_delta positive = more polarized acutely."
       }
     },
-    "consistency_index": 0.24,
+    "consistency_index": 0.25,
     "consistency_details": {
       "planned_days": 51,
-      "completed_days": 12,
-      "matched_days": 12,
+      "completed_days": 13,
+      "matched_days": 13,
       "planned_dates": [
         "2026-09-20",
         "2026-09-27",
@@ -427,7 +427,8 @@
         "2026-12-09",
         "2026-12-11",
         "2026-12-14",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ]
     },
     "phase_detection": {
@@ -480,12 +481,12 @@
     "p_max": 393,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-17T02:51:21.195524",
+    "calculation_timestamp": "2026-12-17T09:30:13.948422",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 89,
-      "activities_7d": 30,
-      "activities_28d": 30,
+      "activities_7d": 32,
+      "activities_28d": 32,
       "planned_workouts_7d": 51,
       "ftp_history_days": {
         "indoor": 0,
@@ -494,6 +495,93 @@
     }
   },
   "recent_activities": [
+    {
+      "id": "i223794797",
+      "date": "2026-12-17T12:32:35",
+      "type": "VirtualRide",
+      "name": "Indoor Cycling",
+      "duration_hours": 0.33,
+      "distance_km": 0.0,
+      "tss": 10,
+      "intensity_factor": 55.00191,
+      "avg_power": null,
+      "normalized_power": null,
+      "avg_hr": 126,
+      "max_hr": 134,
+      "avg_cadence": null,
+      "avg_speed": null,
+      "max_speed": null,
+      "avg_pace": null,
+      "avg_temp": 6.0,
+      "weather": null,
+      "humidity": null,
+      "wind_speed": null,
+      "work_kj": null,
+      "calories": 130,
+      "carbs_used": null,
+      "carbs_ingested": null,
+      "variability_index": null,
+      "decoupling": null,
+      "efficiency_factor": null,
+      "hrrc": null,
+      "elevation_m": null,
+      "feel": null,
+      "rpe": 3,
+      "zone_distribution": {
+        "hr_zones": {
+          "z1_time": 0,
+          "z2_time": 1149,
+          "z3_time": 43,
+          "z4_time": 0,
+          "z5_time": 0
+        }
+      },
+      "has_intervals": true
+    },
+    {
+      "id": "i223794712",
+      "date": "2026-12-17T11:23:06",
+      "type": "WeightTraining",
+      "name": "IntervalCoach - Lower Body Strength",
+      "duration_hours": 1.13,
+      "distance_km": 0.0,
+      "tss": 36,
+      "intensity_factor": 56.339478,
+      "avg_power": null,
+      "normalized_power": null,
+      "avg_hr": 114,
+      "max_hr": 143,
+      "avg_cadence": null,
+      "avg_speed": null,
+      "max_speed": null,
+      "avg_pace": null,
+      "avg_temp": null,
+      "weather": null,
+      "humidity": null,
+      "wind_speed": null,
+      "work_kj": null,
+      "calories": 289,
+      "carbs_used": null,
+      "carbs_ingested": null,
+      "variability_index": null,
+      "decoupling": null,
+      "efficiency_factor": null,
+      "hrrc": null,
+      "elevation_m": null,
+      "feel": null,
+      "rpe": 5,
+      "zone_distribution": {
+        "hr_zones": {
+          "z1_time": 1010,
+          "z2_time": 2474,
+          "z3_time": 597,
+          "z4_time": 4,
+          "z5_time": 0
+        }
+      },
+      "has_intervals": false,
+      "description": "GYM-Upper-Body-B \u00b7 2026\u5e7412\u670817\u65e5 \u5468\u56db\n1 \u5c0f\u65f6 8 \u5206\u949f \u00b7 7,503 kg\n\nBarbell Bent Over Row\n47.5 kg \u00d7 8 (RIR 3), 47.5 kg \u00d7 8 (RIR 2), 47.5 kg \u00d7 8 (RIR 2)\n\nSmith Bench Press\n62 kg \u00d7 8 (RIR 2), 62 kg \u00d7 8 (RIR 2), 62 kg \u00d7 8 (RIR 1)\n\nCable Bar Lateral Pulldown\n35 kg \u00d7 12 (RIR 3), 35 kg \u00d7 12 (RIR 2), 35 kg \u00d7 12 (RIR 0.5)\n\nSmith Incline Bench Press\n42 kg \u00d7 10 (RIR 3), 42 kg \u00d7 10 (RIR 2), 42 kg \u00d7 10 (RIR 0)\n\n\u8d85\u7ea7\u7ec4\nCable Bar High Pulley Overhead Tricep Extension\n15 kg \u00d7 12 (RIR 2), 15 kg \u00d7 12 (RIR 1)\nEz Barbell Curl\n22.5 kg \u00d7 10 (RIR 2), 22.5 kg \u00d7 10 (RIR 1)\n\nDumbbell Lateral Raise\n6 kg \u00d7 12 (RIR 3), 6 kg \u00d7 12 (RIR 2), 6 kg \u00d7 12 (RIR 2)"
+    },
     {
       "id": "i223377638",
       "date": "2026-12-16T12:15:03",
@@ -5395,10 +5483,10 @@
     "bail_no_match": 1
   },
   "weekly_summary": {
-    "total_training_hours": 23.45,
-    "total_training_formatted": "23h27m",
-    "total_tss": 799,
-    "activities_count": 30,
+    "total_training_hours": 24.92,
+    "total_training_formatted": "24h55m",
+    "total_tss": 845,
+    "activities_count": 32,
     "avg_hrv": null,
     "avg_resting_hr": 63.4
   },
