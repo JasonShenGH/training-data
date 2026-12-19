@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-18T21:00:08.241803",
+    "last_updated": "2026-12-19T00:21:34.342158",
     "data_range_days": 90,
     "extended_range_days": 28,
     "version": "3.86"
@@ -107,7 +107,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": -9.7
+        "value": -5.9
       }
     },
     "signal_summary": {
@@ -130,7 +130,7 @@
   "history": {
     "available": true,
     "last_generated": "2026-10-19",
-    "age_days": 60,
+    "age_days": 61,
     "total_months": 29,
     "history_confidence": "high"
   },
@@ -162,10 +162,10 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 23.02,
-      "atl": 32.72,
-      "tsb": -9.7,
-      "ramp_rate": 2.01,
+      "ctl": 22.48,
+      "atl": 28.36,
+      "tsb": -5.88,
+      "ramp_rate": 1.96,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
@@ -241,7 +241,7 @@
     "hrv_baseline_7d": null,
     "rhr_baseline_7d": 63.4,
     "hrv_baseline_28d": null,
-    "rhr_baseline_28d": 60.9,
+    "rhr_baseline_28d": 60.8,
     "latest_hrv": null,
     "latest_rhr": null,
     "acwr": 1.04,
@@ -357,13 +357,12 @@
         "note": "Compares 7d vs 28d Seiler TID to detect distribution shifts. pi_delta positive = more polarized acutely."
       }
     },
-    "consistency_index": 0.23,
+    "consistency_index": 0.24,
     "consistency_details": {
-      "planned_days": 52,
+      "planned_days": 51,
       "completed_days": 12,
       "matched_days": 12,
       "planned_dates": [
-        "2026-09-20",
         "2026-09-27",
         "2026-09-28",
         "2026-10-02",
@@ -444,10 +443,10 @@
         },
         "stream_2": {
           "planned_tss_delta": null,
-          "hard_sessions_planned": 2,
+          "hard_sessions_planned": 1,
           "race_proximity": null,
           "next_week_load": 0.34,
-          "plan_coverage_current_week": 0.4,
+          "plan_coverage_current_week": 0.2,
           "plan_coverage_next_week": 0.6
         },
         "data_quality": "good",
@@ -481,13 +480,13 @@
     "p_max": 393,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-18T21:00:08.240602",
+    "calculation_timestamp": "2026-12-19T00:21:34.341043",
     "data_quality": {
       "hrv_data_points": 0,
-      "rhr_data_points": 89,
+      "rhr_data_points": 88,
       "activities_7d": 31,
       "activities_28d": 31,
-      "planned_workouts_7d": 52,
+      "planned_workouts_7d": 51,
       "ftp_history_days": {
         "indoor": 0,
         "outdoor": 0
@@ -1858,45 +1857,6 @@
     }
   ],
   "wellness_data": [
-    {
-      "date": "2026-09-20",
-      "weight_kg": null,
-      "resting_hr": 63,
-      "hrv_rmssd": null,
-      "hrv_sdnn": 32.697216,
-      "sleep_hours": 7.9,
-      "sleep_formatted": "7h53m",
-      "sleep_quality": null,
-      "sleep_score": null,
-      "mental_energy": null,
-      "avg_sleeping_hr": null,
-      "vo2max": null,
-      "fatigue": null,
-      "soreness": null,
-      "stress": null,
-      "mood": null,
-      "motivation": null,
-      "injury": null,
-      "hydration": null,
-      "spO2": 95.0,
-      "blood_glucose": null,
-      "systolic": null,
-      "diastolic": null,
-      "baevsky_si": null,
-      "lactate": null,
-      "respiration": null,
-      "body_fat_pct": null,
-      "abdomen_cm": null,
-      "steps": 8678,
-      "hydration_volume_l": null,
-      "kcal_consumed": null,
-      "carbohydrates_g": null,
-      "protein_g": null,
-      "fat_g": null,
-      "menstrual_phase": null,
-      "menstrual_phase_predicted": null,
-      "readiness": null
-    },
     {
       "date": "2026-09-21",
       "weight_kg": null,
@@ -5367,21 +5327,48 @@
       "menstrual_phase": null,
       "menstrual_phase_predicted": null,
       "readiness": null
+    },
+    {
+      "date": "2026-12-19",
+      "weight_kg": null,
+      "resting_hr": null,
+      "hrv_rmssd": null,
+      "hrv_sdnn": null,
+      "sleep_hours": null,
+      "sleep_formatted": null,
+      "sleep_quality": null,
+      "sleep_score": null,
+      "mental_energy": null,
+      "avg_sleeping_hr": null,
+      "vo2max": null,
+      "fatigue": null,
+      "soreness": null,
+      "stress": null,
+      "mood": null,
+      "motivation": null,
+      "injury": null,
+      "hydration": null,
+      "spO2": null,
+      "blood_glucose": null,
+      "systolic": null,
+      "diastolic": null,
+      "baevsky_si": null,
+      "lactate": null,
+      "respiration": null,
+      "body_fat_pct": null,
+      "abdomen_cm": null,
+      "steps": null,
+      "hydration_volume_l": null,
+      "kcal_consumed": null,
+      "carbohydrates_g": null,
+      "protein_g": null,
+      "fat_g": null,
+      "menstrual_phase": null,
+      "menstrual_phase_predicted": null,
+      "readiness": null
     }
   ],
   "planned_workouts": [
-    {
-      "id": 167137535,
-      "date": "2026-12-18",
-      "name": "IntervalCoach - Endurance Pickups",
-      "type": "WORKOUT",
-      "sport_type": "Ride",
-      "planned_tss": 24,
-      "duration_hours": 0.5,
-      "duration_formatted": "30m",
-      "workout_summary": "5m @72W | 4\u00d73m @92W / 1m15s rec | 5m @92W | 3m @72W",
-      "description": "Warmup\n- 5m ramp 59-85w 85rpm\n\nMain Set\n4x\n- Endurance 88rpm 3m 85-98w 88rpm\n- Pickup 92rpm 1m15 100-107w 92rpm\n\nMain Set\n- Endurance 88rpm 5m 85-98w 88rpm\n\nCooldown\n- 3m ramp 85-59w\n\n[Weekly Plan - Build \u00b7 type:enduranceWithPickups \u00b7 v:1]\n\n[Watts @ FTP 131]"
-    },
     {
       "id": 167825839,
       "date": "2026-12-20",
@@ -5432,9 +5419,9 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 4,
-    "success": 2,
-    "patternA": 2,
+    "attempted": 3,
+    "success": 1,
+    "patternA": 1,
     "patternB": 0,
     "bail_no_workout_doc": 1,
     "bail_no_match": 2
