@@ -1,35 +1,9 @@
 {
-  "generated_at": "2026-12-29T23:42:39.443189",
+  "generated_at": "2026-12-30T03:46:47.387865",
   "version": "3.86",
   "scan_hours": 72,
   "retention_days": 8,
   "activities": [
-    {
-      "activity_id": "i225670761",
-      "date": "2026-12-21",
-      "type": "VirtualRide",
-      "name": "\u533a\u95f4 2 \u9a91\u884c 20 \u5206\u949f",
-      "interval_summary": [
-        "1x 19m56s 121bpm"
-      ],
-      "intervals": [
-        {
-          "type": "WORK",
-          "label": "1196s@121bpm",
-          "duration_secs": 1196,
-          "avg_hr": 121,
-          "max_hr": 129,
-          "zone": 2
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 3,
-          "avg_hr": 115,
-          "max_hr": 115,
-          "zone": 2
-        }
-      ]
-    },
     {
       "activity_id": "i227106982",
       "date": "2026-12-24",
