@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2027-01-01T23:44:36.467565",
+    "last_updated": "2027-01-02T03:43:55.722566",
     "data_range_days": 90,
     "extended_range_days": 28,
     "version": "3.86"
@@ -89,7 +89,7 @@
       "rhr": {
         "status": "unavailable",
         "value": null,
-        "baseline_7d": 62.6,
+        "baseline_7d": 62.5,
         "delta_bpm": null
       },
       "sleep": {
@@ -107,7 +107,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": -10.9
+        "value": -6.7
       }
     },
     "signal_summary": {
@@ -130,7 +130,7 @@
   "history": {
     "available": true,
     "last_generated": "2026-10-19",
-    "age_days": 74,
+    "age_days": 75,
     "total_months": 29,
     "history_confidence": "high"
   },
@@ -156,10 +156,10 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 25.13,
-      "atl": 36.06,
-      "tsb": -10.93,
-      "ramp_rate": 2.19,
+      "ctl": 24.54,
+      "atl": 31.26,
+      "tsb": -6.72,
+      "ramp_rate": 2.14,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
@@ -196,8 +196,8 @@
       }
     },
     "current_metrics": {
-      "weight_kg": 60.6,
-      "resting_hr": 63,
+      "weight_kg": 60.7,
+      "resting_hr": 59,
       "hrv": null,
       "sleep_quality": null,
       "sleep_hours": null,
@@ -233,9 +233,9 @@
   "derived_metrics": {
     "recovery_index": null,
     "hrv_baseline_7d": null,
-    "rhr_baseline_7d": 62.6,
+    "rhr_baseline_7d": 62.5,
     "hrv_baseline_28d": null,
-    "rhr_baseline_28d": 60.3,
+    "rhr_baseline_28d": 60.1,
     "latest_hrv": null,
     "latest_rhr": null,
     "acwr": 1.07,
@@ -353,11 +353,10 @@
     },
     "consistency_index": 0.14,
     "consistency_details": {
-      "planned_days": 57,
+      "planned_days": 56,
       "completed_days": 10,
       "matched_days": 8,
       "planned_dates": [
-        "2026-10-04",
         "2026-10-05",
         "2026-10-07",
         "2026-10-09",
@@ -441,10 +440,10 @@
         },
         "stream_2": {
           "planned_tss_delta": null,
-          "hard_sessions_planned": 2,
+          "hard_sessions_planned": 1,
           "race_proximity": null,
           "next_week_load": 1.11,
-          "plan_coverage_current_week": 0.4,
+          "plan_coverage_current_week": 0.2,
           "plan_coverage_next_week": 0.8
         },
         "data_quality": "good",
@@ -478,13 +477,13 @@
     "p_max": 392,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2027-01-01T23:44:36.466286",
+    "calculation_timestamp": "2027-01-02T03:43:55.721418",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 88,
       "activities_7d": 29,
       "activities_28d": 29,
-      "planned_workouts_7d": 57,
+      "planned_workouts_7d": 56,
       "ftp_history_days": {
         "indoor": 0,
         "outdoor": 0
@@ -929,7 +928,7 @@
           "z5_time": 0
         }
       },
-      "has_intervals": true,
+      "has_intervals": false,
       "description": "\u5e73\u5747\u963b\u529b3.7\u7684Intenza\u5668\u68b0\u9a91\u884c\uff0c\u603b\u8ddd\u79bb11.11\u516c\u91cc\u3001\u5747\u901f18.8km/h\u3001\u5747\u8e0f\u989188 RPM\u3001\u5747\u529f\u738744W"
     },
     {
@@ -1764,45 +1763,6 @@
     }
   ],
   "wellness_data": [
-    {
-      "date": "2026-10-04",
-      "weight_kg": null,
-      "resting_hr": 63,
-      "hrv_rmssd": null,
-      "hrv_sdnn": 33.867928,
-      "sleep_hours": 7.92,
-      "sleep_formatted": "7h55m",
-      "sleep_quality": null,
-      "sleep_score": null,
-      "mental_energy": null,
-      "avg_sleeping_hr": null,
-      "vo2max": null,
-      "fatigue": null,
-      "soreness": null,
-      "stress": null,
-      "mood": null,
-      "motivation": null,
-      "injury": null,
-      "hydration": null,
-      "spO2": 96.0,
-      "blood_glucose": null,
-      "systolic": null,
-      "diastolic": null,
-      "baevsky_si": null,
-      "lactate": null,
-      "respiration": null,
-      "body_fat_pct": null,
-      "abdomen_cm": null,
-      "steps": 6784,
-      "hydration_volume_l": null,
-      "kcal_consumed": null,
-      "carbohydrates_g": null,
-      "protein_g": null,
-      "fat_g": null,
-      "menstrual_phase": null,
-      "menstrual_phase_predicted": null,
-      "readiness": null
-    },
     {
       "date": "2026-10-05",
       "weight_kg": null,
@@ -5237,6 +5197,45 @@
     },
     {
       "date": "2027-01-01",
+      "weight_kg": 60.7,
+      "resting_hr": 59,
+      "hrv_rmssd": null,
+      "hrv_sdnn": 40.668583,
+      "sleep_hours": 6.36,
+      "sleep_formatted": "6h21m",
+      "sleep_quality": null,
+      "sleep_score": null,
+      "mental_energy": null,
+      "avg_sleeping_hr": null,
+      "vo2max": null,
+      "fatigue": null,
+      "soreness": null,
+      "stress": null,
+      "mood": null,
+      "motivation": null,
+      "injury": null,
+      "hydration": null,
+      "spO2": 97.0,
+      "blood_glucose": null,
+      "systolic": null,
+      "diastolic": null,
+      "baevsky_si": null,
+      "lactate": null,
+      "respiration": null,
+      "body_fat_pct": 15.8,
+      "abdomen_cm": null,
+      "steps": 7843,
+      "hydration_volume_l": 0.4760771,
+      "kcal_consumed": 2335,
+      "carbohydrates_g": 289.05435,
+      "protein_g": 139.94423,
+      "fat_g": 69.891335,
+      "menstrual_phase": null,
+      "menstrual_phase_predicted": null,
+      "readiness": null
+    },
+    {
+      "date": "2027-01-02",
       "weight_kg": null,
       "resting_hr": null,
       "hrv_rmssd": null,
@@ -5276,18 +5275,6 @@
     }
   ],
   "planned_workouts": [
-    {
-      "id": 173407541,
-      "date": "2027-01-01",
-      "name": "IntervalCoach - Cadence Endurance",
-      "type": "WORKOUT",
-      "sport_type": "Ride",
-      "planned_tss": 46,
-      "duration_hours": 1.0,
-      "duration_formatted": "1h",
-      "workout_summary": "9m @76W | 3m @92W | 3\u00d77m @92W / 7m rec | 6m @72W",
-      "description": "Warmup\n- 9m ramp 59-92w 85rpm\n\nMain Set\n- Settle In 85rpm 3m 92w 85rpm\n\n3x\n- High Cadence 100rpm 7m 92w 100rpm\n- Low Cadence 70rpm 7m 92w 70rpm\n\nCooldown\n- 6m ramp 85-59w\n\n\n[Weekly Plan - Build \u00b7 type:enduranceCadence \u00b7 v:1]\n\n[Watts @ FTP 131]"
-    },
     {
       "id": 174065336,
       "date": "2027-01-03",
@@ -5350,9 +5337,9 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 4,
-    "success": 2,
-    "patternA": 2,
+    "attempted": 3,
+    "success": 1,
+    "patternA": 1,
     "patternB": 0,
     "bail_no_workout_doc": 2,
     "bail_no_match": 2
@@ -5363,7 +5350,7 @@
     "total_tss": 780,
     "activities_count": 29,
     "avg_hrv": null,
-    "avg_resting_hr": 62.6
+    "avg_resting_hr": 62.5
   },
   "race_calendar": {
     "next_race": null,
